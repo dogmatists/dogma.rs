@@ -136,7 +136,7 @@ Features are available through `dogma` and the owning component crate.
 | Feature | Version | Summary |
 | --- | --- | --- |
 | [`camino`] | 1.2 | `AncestorPath` conversions with UTF-8 paths |
-| [`clap`] | 4.5 | `IriValueParser`, `UriValueParser`; optional scheme filters |
+| [`clap`] | 4.6.7 | `IriValueParser`, `UriValueParser`; optional scheme filters |
 | [`email-address`] | 0.2.9 | Single-mailbox `mailto:` conversions with `EmailAddress` |
 | [`fluent-uri`] | 0.4.1 | Checked borrowed/owned URI/IRI conversions |
 | [`iref`] | 4.3 | Spelling-preserving borrowed/owned URI/IRI conversions |
