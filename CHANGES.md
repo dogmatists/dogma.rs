@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## 0.4.0 - 2026-11-28
 ### Changed
 - **Breaking:** mark `IriError`, `UriError`, and `MailtoError`
   `#[non_exhaustive]`, so that enabling `std` (which adds path variants) no
@@ -31,11 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   registered names once and rejects empty or undecodable hosts with
   `InvalidInput`.
 - Move every crate to Rust edition 2024 and the MSRV-aware resolver 3.
-
 ### Added
-- `dogma-fs`: New crate for filesystem operations on `dogma-path` types, with
-  no items yet; `dogma` re-exports it as `dogma::fs` with the `fs` feature,
-  which `all` includes.
 - `dogma-traits`: Serialize `Send`, `Sync`, and `Send + Sync` trait objects
   of every trait that already serializes as `dyn Trait`.
 - docs.rs builds every crate with all features and labels feature-gated items.
@@ -55,6 +51,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   to `String`, which move owned storage without copying.
 - `dogma-path`: `AncestorPath` is `Copy` and converts into `NonZeroUsize` and
   `usize`.
+- `dogma-fs`: New crate for filesystem operations on `dogma-path` types, with
+  no items yet; `dogma` re-exports it as `dogma::fs` with the `fs` feature,
+  which `all` includes.
 - `dogma`: Document the `unstable` feature as reserved for future APIs exempt
   from semver guarantees.
 - Re-export the upstream crates used in public signatures: `dogma-uri`

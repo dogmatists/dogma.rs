@@ -162,7 +162,7 @@ dependencies = [
 
 [[package]]
 name = "dogma"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "clap",
  "dogma-fs",
@@ -177,14 +177,14 @@ dependencies = [
 
 [[package]]
 name = "dogma-fs"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "dogma-path",
 ]
 
 [[package]]
 name = "dogma-path"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "camino",
  "serde",
@@ -193,7 +193,7 @@ dependencies = [
 
 [[package]]
 name = "dogma-traits"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "serde",
  "serde_test",
@@ -201,7 +201,7 @@ dependencies = [
 
 [[package]]
 name = "dogma-uri"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "clap",
  "email_address",
@@ -218,7 +218,7 @@ dependencies = [
 
 [[package]]
 name = "dogma-uuid"
-version = "0.3.1"
+version = "0.4.0"
 dependencies = [
  "serde",
  "serde_test",

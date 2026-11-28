@@ -18,7 +18,7 @@
 
 </sub>
 
-**Status:** pre-1.0; see the [changelog] for 0.3 breaking changes.
+**Status:** pre-1.0; see the [changelog] for 0.4 breaking changes.
 
 ## ✨ Features
 
@@ -49,21 +49,21 @@ All components, Serde, and `std`:
 
 ```toml
 [dependencies]
-dogma = "0.3"
+dogma = "0.4"
 ```
 
 Only URI/IRI support and its dependencies, without `std`:
 
 ```toml
 [dependencies]
-dogma = { version = "0.3", default-features = false, features = ["uri"] }
+dogma = { version = "0.4", default-features = false, features = ["uri"] }
 ```
 
 Or depend directly on a component:
 
 ```toml
 [dependencies]
-dogma-uri = "0.3"
+dogma-uri = "0.4"
 ```
 
 </details>
