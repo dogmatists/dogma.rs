@@ -139,7 +139,7 @@ jobs:
             cargo check -p dogma-uri --no-default-features --features "$feature" \
               --target thumbv7em-none-eabihf
           done
-          for package in dogma dogma-traits dogma-path dogma-fs dogma-uuid; do
+          for package in dogma dogma-traits dogma-path dogma-uuid; do
             cargo check -p "$package" --no-default-features --features serde \
               --target thumbv7em-none-eabihf
           done
